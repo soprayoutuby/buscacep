@@ -1,0 +1,51 @@
+.container {
+ display: flex;
+ flex-direction: column;
+  width: 100%;
+  max-width: 450px;
+  padding: 10px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+ 
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+
+
+
+.linha{
+    display: flex;
+    background-color: rgb(230, 226, 226);
+    width: 100%;
+    max-width: 430px;
+    padding: 5px;
+    border-radius: 5px;
+
+}
+
+.logradouro ,.bairro , .uf, .ddd{
+   font-size: 16px;
+   font-weight: bold;
+   width: 27%;
+}
+
+.uf{
+    padding-left: 75px;
+    padding-right: 20px;
+   
+
+}
+
+.ddd{
+    padding-left: 65px;
+
+}
+
+
+.cep
+{
+    font-weight: bolder;
+    font-size: 18px;
+}
